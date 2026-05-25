@@ -12,7 +12,7 @@
 #main {
   display: flex;
 
-  #imagem {
+  #painelImagem {
     position: relative;
     width: var(--imagem);
     background-image: url("./img/fundo.jpg");
@@ -30,7 +30,7 @@
         text-decoration: underline;
       }
     }
-    .log {
+    .logImg {
       display: flex;
       justify-content: center;
       align-items: center;
@@ -54,10 +54,10 @@
   }
 }
 
-#formulario {
+#areaFormulario {
   margin-top: 7%;
   width: var(--formulario);
-  .qualquercoisa {
+  .conteudoForm{
     padding-left: 10%;
     box-shadow: 2px 5px rgba(56, 56, 56, 0.1);
   }
@@ -73,7 +73,7 @@
     font-family: var(--fonte);
     margin: 30px 0 30px 10px;
   }
-  #organizar {
+  #formContainer {
     margin-left: 9px;
     width: 500px;
     height: 200px;
@@ -98,7 +98,7 @@
       border: 2px solid rgb(43, 0, 255);
     }
   }
-  #button_Submit {
+  #submitArea {
     padding-left: 10%;
     button {
       margin: 3% auto;
@@ -108,7 +108,7 @@
       height: 40px;
       color: var(--cores);
     }
-    .log_in {
+    .loginTexto{
       font-family: var(--fonte);
       font-weight: 700;
       font-size: 18px;
